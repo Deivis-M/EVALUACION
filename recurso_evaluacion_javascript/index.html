@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Torneos Gamer</title>
+</head>
+
+<body>
+    <!-- Encabezado Principal -->
+    <header>
+        <h1>Torneos Gamer</h1> 
+    </header>
+    <!-- Contenido Principal -->
+    <main>
+        
+        <!-- Actividad 1. Formulario de Registro (15 puntos) -->
+         <h2>Nombre del torneo : <input type="text" id="txtTorneo" ></h2>
+         <h2>Categorias: <input type="text" id="txtCategoria" ></h2>
+         <h3>  Las categorias pueden ser :Lucha, Estrategia, Arcade, Deportes y Aventura</h3>
+         <h2>Participantes: <input type="text" id="txtParticipantes"></h2>
+         <h2>Valor de inscripcion: <input type="text" id="txtValorInscripcion"></h2>
+         <h2>Email de organizador : <input type="text" id="txtEmail"></h2>
+         <input type="button" value="REGISTRAR TORNEO" onclick="registrarTorneo()">
+         <h3 id="lblMensajeErro"></h3>
+        <!-- Actividad 2. Crear la tabla (10 puntos) -->
+        <table >
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Categoria </th>
+                <th>Participantes</th>
+                <th>Valor de inscripcion</th>
+                <th>Email</th>
+                <th>Recaudacion</th>
+            </tr>
+             <tbody id="tablaDatos">
+            </tbody>
+        </thead>
+        </table>        
+
+    </main>
+    <!-- Enlace al archivo de JavaScript de la evaluación -->
+     <script src="dashboard.js"></script>
+</body>
+
+</html>
